@@ -9,8 +9,8 @@ Why are they any good? Well, once an agent knows which Pokemon he wants to chase
 To make sure a fast agents spends more time where there are no slow agents is key to catching the most pokemons, so slow agents can become fast agents. For that I used to make fast agents prefer to go to areas without slow pokemons. If there are no pokemons in the area he was assigned to he will just go after the closed pokemon to him.
 Another use for range for pokemons is once they are all fast, each agent will be assigned to different range in the map. That helps with making sure that they are not stack together, and each area of the map is being watched after when new pokemons arrive.
 
-## Choosing which Pokemon he should chase
-Thanks to the forwarding tables every agent can easily know which Pokemon he should go after, he just need the id of the edge that the Pokemon is on and he can tell how far the Pokemon is from him. In that way agent can know easily which pokemon is closest.
+## Choosing which Pokemon an agent should chase
+Thanks to the forwarding tables every agent can easily know which Pokemon he should go after, he just need the id of the edge that the Pokemon is on and he can tell how far the Pokemon is from him. In that way the agent can know easily which pokemon is closest.
 Another way of choosing the best pokemon, after choosing a pokemon to chase my agents will avoid the following situation:
 
 
